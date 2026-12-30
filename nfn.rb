@@ -5,21 +5,21 @@
 class Nfn < Formula
   desc "CLI for the Nordic Financial News API"
   homepage "https://github.com/nordic-financial-news/nfn-cli"
-  version "0.15.1"
+  version "0.16.0"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/nordic-financial-news/nfn-cli/releases/download/v0.15.1/nfn-cli_darwin_amd64.tar.gz"
-      sha256 "381ff8de05de97b979e546056e08769953a5a93c9837ab44b2e59dd24e6560d2"
+      url "https://github.com/nordic-financial-news/nfn-cli/releases/download/v0.16.0/nfn-cli_darwin_amd64.tar.gz"
+      sha256 "0e69e8e5755585624a21e59a513290a18545dd30c0ba2d0aa69779fc82e3d0c2"
 
       define_method(:install) do
         bin.install "nfn"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/nordic-financial-news/nfn-cli/releases/download/v0.15.1/nfn-cli_darwin_arm64.tar.gz"
-      sha256 "a7a69beed5e913eb98a0d7a137a208a81e610ac00ff0dbe8c9839c663da97fe0"
+      url "https://github.com/nordic-financial-news/nfn-cli/releases/download/v0.16.0/nfn-cli_darwin_arm64.tar.gz"
+      sha256 "d18f14b9dc5b0f04f2febf9e231e5bc3c0f5c292f4b5a9caf1df0e71b031af27"
 
       define_method(:install) do
         bin.install "nfn"
@@ -29,15 +29,15 @@ class Nfn < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/nordic-financial-news/nfn-cli/releases/download/v0.15.1/nfn-cli_linux_amd64.tar.gz"
-      sha256 "752af6cff6d9cc76e6fb0c699cf95d12ec38f5545cf2a602877a3b986df75f86"
+      url "https://github.com/nordic-financial-news/nfn-cli/releases/download/v0.16.0/nfn-cli_linux_amd64.tar.gz"
+      sha256 "8692e190948886512140a5773eb9281e8da471c1925cffa2a503ca7d6685d8e5"
       define_method(:install) do
         bin.install "nfn"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/nordic-financial-news/nfn-cli/releases/download/v0.15.1/nfn-cli_linux_arm64.tar.gz"
-      sha256 "3e67a6454f7831b77a7a1f5168fcdcc5211767836d670bd14402df5e4bd4fd77"
+      url "https://github.com/nordic-financial-news/nfn-cli/releases/download/v0.16.0/nfn-cli_linux_arm64.tar.gz"
+      sha256 "075fa8c315e8b8248668fd479466ea1395ef09fab8241f93b92116326685c752"
       define_method(:install) do
         bin.install "nfn"
       end
